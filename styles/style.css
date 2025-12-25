@@ -1,4 +1,5 @@
 @import url('./fonts.css');
+@import url('./grid.css');
 
 :root {
   /* *_______________Neutral_______________* */
@@ -9,6 +10,7 @@
   --color-black: #000000;
   --color-blue: #0CBBC7;
 }
+
 /* *_______________MAIN STYLES_______________* */
 *,
 *::before,
@@ -63,6 +65,7 @@ a {
   color: var(--color-white);
   background: var(--color-blue);
   transition: all 0.1s ease;
+  letter-spacing: 0.01em;
 }
 
 .btn:hover {
@@ -85,7 +88,7 @@ a {
 }
 
 .container {
-  max-width: 944px;
+  max-width: 974px;
   width: 100%;
   margin: 0 auto;
   padding: 0 16px;
@@ -93,6 +96,36 @@ a {
 
 .container--big {
   max-width: 1140px;
+}
+
+.title-small {
+  display: inline-block;
+  font-size: 8px;
+  color: var(--color-blue);
+  font-weight: 700;
+  padding: 6px 10px;
+  border-radius: 60px;
+  background: #EFFEFF;
+  text-transform: uppercase;
+}
+
+.title-block {
+  margin: 0;
+  font-size: 28px;
+  color: var(--color-black);
+  font-weight: 400;
+}
+
+.title-block span {
+  font-weight: 700;
+}
+
+.line {
+  border: 1px solid #000;
+  box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+  opacity: 0.05;
+  height: 1px;
+  background: #000;
 }
 
 /* *_______________header_______________* */
@@ -151,7 +184,6 @@ a {
 }
 
 /* *_______________product-description_______________* */
-
 .product-description {
   background-color: #EDFEFF;
   background-image: url(../img/description-bg.png);
@@ -191,7 +223,6 @@ a {
 }
 
 /* *_______________companies_______________* */
-
 .companies {
   padding-top: 255px;
   padding-bottom: 100px;
@@ -203,24 +234,6 @@ a {
   align-items: center;
   gap: 11px;
   margin-bottom: 54px;
-}
-
-.companies-title > :nth-child(1) {
-  font-size: 8px;
-  color: var(--color-blue);
-  font-weight: 700;
-  padding: 6px 10px;
-  border-radius: 60px;
-  background: #EFFEFF;
-}
-
-.companies-title > :nth-child(2) {
-  font-size: 28px;
-  color: var(--color-black);
-}
-
-.companies-title > :nth-child(2) span {
-  font-weight: 700;
 }
 
 .companies-img {
@@ -248,3 +261,169 @@ a {
 }
 
 /* *_______________tool_______________* */
+.tool {
+  padding-bottom: 100px;
+}
+
+.tool_wrap {
+  display: flex;
+  margin-top: 48px;
+  justify-content: space-between;
+}
+
+.tool-wrap_left {
+  max-width: 446px;
+  padding-top: 86px;
+}
+
+.tool-wrap_left h2 {
+  margin-top: 10px;
+  margin-bottom: 20px;
+}
+
+.tool-wrap-left_info {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-bottom: 50px;
+  max-width: 365px;
+}
+
+.tool-wrap-right_img {
+  max-width: 456px;
+}
+
+.tool-wrap-right_img img {
+  border-radius: 10px;
+}
+
+/* *_______________awards_______________* */
+.awards {
+  text-align: center;
+  padding-bottom: 100px;
+}
+
+.awards .title-small {
+  margin-top: 100px;
+  margin-bottom: 10px;
+}
+
+.awards_cards {
+  display: flex;
+  margin-top: 60px;
+  flex-wrap: wrap;
+  gap: 50px 60px;
+}
+
+.awards-cards_item {
+  padding: 45px;
+  background-color: #FFF5F3;
+  border-radius: 4px;
+}
+
+.awards-cards-item_text {
+  max-width: 171px;
+  margin-top: 10px;
+  color: var(--color-black);
+  font-weight: 700;
+  line-height: 162%;
+}
+
+.awards_cards > :nth-child(1) {
+  background-color: #FFF5F3;
+}
+.awards_cards > :nth-child(2) {
+  background-color: #FFF0F9;
+}
+.awards_cards > :nth-child(3) {
+  background-color: #ECFFFF;
+}
+.awards_cards > :nth-child(4) {
+  background-color: #F6F4FF;
+}
+.awards_cards > :nth-child(5) {
+  background-color: #FFF9E7;
+}
+.awards_cards > :nth-child(6) {
+  background-color: #FFEDE4;
+}
+
+/* *_______________for-people_______________* */
+.for-people .title-small {
+  margin-top: 150px;
+}
+
+.for-people_title {
+  text-align: center;
+  gap: 10px;
+}
+
+.for-people_tabs {
+  display: flex;
+  gap: 145px;
+  margin-top: 52px;
+  margin-bottom: 20px;
+}
+
+.for-people-tabs_item {
+  display: flex;
+  text-align: center;
+  gap: 5px;
+}
+
+.for-people-tabs_item span {
+  color: #858585;
+  opacity: 0.5;
+}
+
+.for-people-tabs_item img {
+  opacity: 0.5;
+}
+
+.for-people_bg .container--big {
+  display: flex;
+  gap: 125px;
+}
+
+.for-people-info_left {
+  max-width: 359px;
+}
+
+.for-people-info_right {
+  width: 462px;
+}
+
+.for-people-info_right img {
+  border-radius: 4px;
+}
+
+.for-people_bg {
+  padding: 50px 0;
+  background-color: #EDFEFF;
+}
+
+.for-people-info_left {
+  display: flex;
+  flex-direction: column;
+}
+
+.for-people-info-left_title span {
+  color: var(--color-black);
+  display: block;
+}
+
+.for-people-info-left_title :nth-child(1) {
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1;
+  margin-bottom: 20px;
+}
+
+.for-people-info-left_title :nth-child(2) {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.for-people-info_left p {
+  margin-bottom: 30px;
+}
